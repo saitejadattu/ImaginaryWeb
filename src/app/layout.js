@@ -1,6 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import Header from "./Header/page";
+import Footer from "./Footer/page";
+import WhyChooseUs from "./WhyChooseUs/page";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -22,7 +24,10 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Header />
+        <WhyChooseUs />
         {children}
+        <Footer />
       </body>
     </html>
   );
