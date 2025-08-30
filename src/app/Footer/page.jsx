@@ -34,9 +34,9 @@ const Footer = () => {
           <ul className="space-y-2 text-sm">
             <li><Link href="/Home" className="hover:text-white">Home</Link></li>
             <li><Link href="/About" className="hover:text-white">About</Link></li>
-            <li><Link href="/services" className="hover:text-white">Services</Link></li>
-            <li><Link href="/case-studies" className="hover:text-white">Case Studies</Link></li>
-            <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
+            <li><Link href="/Services" className="hover:text-white">Services</Link></li>
+            <li><Link href="/CaseStudies" className="hover:text-white">Case Studies</Link></li>
+            <li><Link href="/Contact" className="hover:text-white">Contact</Link></li>
           </ul>
         </div>
 

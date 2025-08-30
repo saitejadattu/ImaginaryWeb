@@ -46,7 +46,7 @@ const Header = () => {
         {/* Right: CTA Button (hidden on mobile) */}
         <div className="hidden md:block">
           <Link
-            href="/get-started"
+            href="/GetStarted"
             className="bg-gradient-to-r from-purple-500 to-indigo-600 text-white px-5 py-2 rounded-xl shadow hover:opacity-90 transition"
           >
             Get Started →
@@ -102,7 +102,7 @@ const Header = () => {
             Contact
           </Link>
           <Link
-            to="/GetStarted"
+            href="/GetStarted"
             className="block bg-gradient-to-r from-purple-500 to-indigo-600 text-white px-5 py-2 rounded-xl shadow hover:opacity-90 transition text-center"
           >
             Get Started →
